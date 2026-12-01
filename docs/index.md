@@ -11,6 +11,7 @@ have run workloads on.
 - **[GPU programming notes](notes/index.md)**: CUDA from the execution model up to
   multi-GPU and profiling.
 - **[Cheat sheet](notes/cheatsheet.md)**: one page of APIs, limits and formulas.
+- **[HPC and ML infrastructure](hpc/index.md)**: the cluster around the GPUs: Linux nodes, InfiniBand/RoCE, Lustre/GPFS/VAST/NFS, file formats and compression, data movement, Slurm/HyperQueue/Ray, troubleshooting, automation; with a cheat sheet, interview Q&A and tested tools.
 - **[Interview Q&A](interview-qa.md)**: GPU, ML-systems and multi-GPU interview questions with short answers.
 - **[Classic custom kernels](kernels/index.md)**: fused activations, RoPE, fused cross-entropy, top-k, bitonic and radix sort, Philox dropout, int8 quantization, embedding bag, max pooling: one picture and the key lines each, tested CUDA C++.
 - **[C++ for GPU programmers](cpp/index.md)**: the C++ behind CUDA code, one picture and a few lines at a time (follows CoffeeBeforeArch's *C++ From Scratch*).

@@ -71,6 +71,7 @@ extra_javascript:
   - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
 
 exclude_docs: |
+  hpc/src/__pycache__/
   __pycache__/
   trace_*.json
 
@@ -170,6 +171,20 @@ nav:
           - "Chapter 56: What kernel time measures": notes/before-gpu/the-measurement-mandate/chapter-56.md
       # end before-gpu nav
   - Interview Q&A: interview-qa.md
+  - HPC infrastructure:
+      - Overview: hpc/index.md
+      - 1. Linux for HPC nodes: hpc/01-linux-for-hpc.md
+      - 2. Supporting distributed training: hpc/02-distributed-training.md
+      - 3. InfiniBand and Ethernet fabrics: hpc/03-interconnects.md
+      - 4. Parallel and distributed storage: hpc/04-parallel-storage.md
+      - 5. File formats and compression: hpc/05-file-formats-compression.md
+      - 6. Data movement: hpc/06-data-movement.md
+      - 7. Slurm and meta-schedulers: hpc/07-slurm-and-meta-schedulers.md
+      - 8. Troubleshooting across the stack: hpc/08-troubleshooting.md
+      - 9. Automation and monitoring: hpc/09-automation-observability.md
+      - 10. Advising and evaluation: hpc/10-advising-and-evaluation.md
+      - HPC cheat sheet: hpc/cheatsheet.md
+      - HPC interview Q&A: hpc/interview-qa.md
   - LeetGPU solutions (Triton + CUDA):
       - Overview: leetgpu/index.md
       - Benchmark, profile, scale: leetgpu/benchmarking.md
