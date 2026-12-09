@@ -72,6 +72,7 @@ extra_javascript:
 
 exclude_docs: |
   hpc/src/__pycache__/
+  h100/src/__pycache__/
   __pycache__/
   trace_*.json
 
@@ -171,6 +172,20 @@ nav:
           - "Chapter 56: What kernel time measures": notes/before-gpu/the-measurement-mandate/chapter-56.md
       # end before-gpu nav
   - Interview Q&A: interview-qa.md
+  - Hopper (H100):
+      - Overview: h100/index.md
+      - 1. The H100 as a machine: h100/01-hopper-architecture.md
+      - 2. Clusters, data types, inline PTX: h100/02-clusters-and-ptx.md
+      - 3. Asynchronicity and barriers: h100/03-async-and-barriers.md
+      - 4. cuTensorMap: h100/04-cutensormap.md
+      - 5. cp.async.bulk: h100/05-cp-async-bulk.md
+      - 6. WGMMA part 1: h100/06-wgmma-part-1.md
+      - 7. WGMMA part 2: h100/07-wgmma-part-2.md
+      - 8. Kernel design: h100/08-kernel-design.md
+      - 8a. Stream-K: h100/08a-stream-k.md
+      - 8b. Kernel launch: h100/08b-kernel-launch.md
+      - 9. Multi-GPU part 1: h100/09-multi-gpu-part-1.md
+      - 10. Multi-GPU part 2: h100/10-multi-gpu-part-2.md
   - HPC infrastructure:
       - Overview: hpc/index.md
       - 1. Linux for HPC nodes: hpc/01-linux-for-hpc.md
