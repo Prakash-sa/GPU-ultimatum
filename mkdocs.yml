@@ -211,7 +211,19 @@ nav:
       - 7. Shapes and layout: ml/07-shapes.md
       - 8. Inference: ml/08-inference.md
       - 9. Putting it together: ml/09-putting-it-together.md
+      - 10. Data parallel (DDP): ml/10-ddp.md
+      - 11. FSDP: ml/11-fsdp.md
+      - 12. DeepSpeed ZeRO: ml/12-deepspeed.md
+      - 13. Parallelism layout: ml/13-parallelism-layout.md
+      - 14. Custom kernels as PyTorch ops: ml/14-custom-ops.md
+      - 15. Custom kernel catalog: ml/15-kernel-catalog.md
       - ML optimization cheat sheet: ml/cheatsheet.md
+  - System design:
+      - Overview: system-design/index.md
+      - 1. Training platform (70B): system-design/01-training-platform.md
+      - 2. LLM serving: system-design/02-llm-serving.md
+      - 3. Training data pipeline: system-design/03-data-pipeline.md
+      - 4. Recommendation training: system-design/04-recsys-training.md
   - LeetGPU solutions (Triton + CUDA):
       - Overview: leetgpu/index.md
       - Benchmark, profile, scale: leetgpu/benchmarking.md

@@ -31,7 +31,7 @@ only if tokens/s goes up.
 | 5 | `torch.compile` | fuses the remaining elementwise ops |
 | 6 | Shapes: pad vocab and dims, fixed sizes | full tiles, no recompiles |
 | 7 | Increase the batch until memory is full; checkpoint if needed | larger GEMMs, better efficiency |
-| 8 | Only then: multi-GPU (DDP → FSDP) | more GPUs multiply whatever efficiency step 7 reached |
+| 8 | Only then: multi-GPU ([DDP](10-ddp.md) → [FSDP](11-fsdp.md)) | more GPUs multiply whatever efficiency step 7 reached |
 
 **Tested on CPU:** compiled, bf16 autocast and 2 micro-batches per step, the loss
 falls from 7.15 to 5.38 in 15 steps on a synthetic task; each technique on its own is

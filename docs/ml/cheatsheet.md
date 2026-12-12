@@ -16,6 +16,11 @@
 | GEMM slower than its size suggests | dims not multiples of 64 | pad dims and vocab | [7](07-shapes.md) |
 | CNN slow on tensor cores | NCHW layout, `aten::copy_` | `channels_last`, `cudnn.benchmark` | [7](07-shapes.md) |
 | LLM decode slow | tokens/s vs batch size | batch, KV cache, GQA, int8/int4 weights | [8](08-inference.md) |
+| multi-GPU scaling poor (DDP) | profiler: exposed all-reduce after backward | `bucket_cap_mb`, `no_sync` with accumulation, bf16 comm hook | [10](10-ddp.md) |
+| model + optimizer don't fit one GPU | 16 B/param > HBM | FSDP2 / ZeRO-3, HSDP across nodes | [11](11-fsdp.md), [12](12-deepspeed.md) |
+| still doesn't fit when sharded | shards + activations > HBM | activation checkpointing, then CPU/NVMe offload | [12](12-deepspeed.md) |
+| one layer's activations too large | per-layer memory | tensor parallel inside the node, context parallel | [13](13-parallelism-layout.md) |
+| custom kernel causes a graph break | `TORCH_LOGS=graph_breaks` | register it with `torch.library` + fake impl | [14](14-custom-ops.md) |
 
 ## Numbers to remember
 
