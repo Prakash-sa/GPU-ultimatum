@@ -12,6 +12,7 @@ have run workloads on.
   multi-GPU and profiling.
 - **[Cheat sheet](notes/cheatsheet.md)**: one page of APIs, limits and formulas.
 - **[Hopper (H100) programming](h100/index.md)**: TMA and cuTensorMap, mbarriers, clusters and DSMEM, WGMMA, warp-specialized pipelines, Stream-K, programmatic dependent launch, DGX H100 and NCCL bootstrap. Follows the lessons of Prateek Shukla's *CUDA Programming for NVIDIA H100s* (slides linked per lesson); sm_90a examples compile-checked.
+- **[ML optimization](ml/index.md)**: making PyTorch code fast: measuring a step, input pipeline and sync points, mixed precision, `torch.compile`, fused attention and optimizers, the memory budget, shapes, LLM inference; figure-first, with a tested example step and a cheat sheet.
 - **[HPC and ML infrastructure](hpc/index.md)**: the cluster around the GPUs: Linux nodes, InfiniBand/RoCE, Lustre/GPFS/VAST/NFS, file formats and compression, data movement, Slurm/HyperQueue/Ray, troubleshooting, automation; with a cheat sheet, interview Q&A and tested tools.
 - **[Interview Q&A](interview-qa.md)**: GPU, ML-systems and multi-GPU interview questions with short answers.
 - **[Classic custom kernels](kernels/index.md)**: fused activations, RoPE, fused cross-entropy, top-k, bitonic and radix sort, Philox dropout, int8 quantization, embedding bag, max pooling: one picture and the key lines each, tested CUDA C++.

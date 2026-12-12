@@ -200,6 +200,18 @@ nav:
       - 10. Advising and evaluation: hpc/10-advising-and-evaluation.md
       - HPC cheat sheet: hpc/cheatsheet.md
       - HPC interview Q&A: hpc/interview-qa.md
+  - ML optimization:
+      - Overview: ml/index.md
+      - 1. Measure the step: ml/01-measure.md
+      - 2. Input pipeline and sync points: ml/02-input-and-sync.md
+      - 3. Mixed precision: ml/03-mixed-precision.md
+      - 4. torch.compile: ml/04-torch-compile.md
+      - 5. Fused kernels: ml/05-fused-kernels.md
+      - 6. The memory budget: ml/06-memory.md
+      - 7. Shapes and layout: ml/07-shapes.md
+      - 8. Inference: ml/08-inference.md
+      - 9. Putting it together: ml/09-putting-it-together.md
+      - ML optimization cheat sheet: ml/cheatsheet.md
   - LeetGPU solutions (Triton + CUDA):
       - Overview: leetgpu/index.md
       - Benchmark, profile, scale: leetgpu/benchmarking.md
