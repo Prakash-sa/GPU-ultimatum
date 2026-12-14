@@ -25,6 +25,8 @@ lesson.
 | [8. Special topics](08-special.md) | 43–47: namespaces, random numbers, file I/O, `constexpr`, concepts | compute it at compile time |
 | [9. The same C++ inside CUDA](09-cpp-in-cuda.md) | — | what works on host, device, or both |
 
+Next: [High-performance C++](../cpp-perf/index.md) measures what makes this C++ fast or slow.
+
 ## Run the code
 
 Every snippet comes from a complete program in [`docs/cpp/src/`](https://github.com/Prakash-sa/GPU-ultimatum/tree/main/docs/cpp/src).

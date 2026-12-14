@@ -18,6 +18,7 @@ have run workloads on.
 - **[Interview Q&A](interview-qa.md)**: GPU, ML-systems and multi-GPU interview questions with short answers.
 - **[Classic custom kernels](kernels/index.md)**: fused activations, RoPE, fused cross-entropy, top-k, bitonic and radix sort, Philox dropout, int8 quantization, embedding bag, max pooling: one picture and the key lines each, tested CUDA C++.
 - **[C++ for GPU programmers](cpp/index.md)**: the C++ behind CUDA code, one picture and a few lines at a time (follows CoffeeBeforeArch's *C++ From Scratch*).
+- **[High-performance C++](cpp-perf/index.md)**: making C++ fast on a CPU, with eight measured experiments: caches, SIMD, allocation, branches, threads, abstraction cost and a matmul case study.
 - **[CUDA crash course](cuda-course/index.md)**: vector add, matmul, reduction, histogram and convolution, improved one visual step at a time (follows CoffeeBeforeArch's *CUDA Crash Course*).
 - **[Before GPU Engineering](notes/before-gpu/index.md)**: a 56-chapter, first-principles notebook on how GPU hardware works, from transistors to profiling. By Ranjan Yadav (MIT), part of the notes.
 - **[LeetGPU solutions in Triton and CUDA](leetgpu/index.md)**: 23 problems, each solved in Triton and in CUDA C++, tested, with explanations, T4 vs H100 notes, profiling steps and videos. Plus four stream practice problems (S1–S4): pipelined copies, fork-join with events, halo overlap, CUDA Graphs.

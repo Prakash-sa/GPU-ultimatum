@@ -1,0 +1,6 @@
+{"bench":"saxpy","variant":"scalar","x":4096,"value":0.37449,"unit":"ns/elem"}
+{"bench":"saxpy","variant":"auto-vectorized","x":4096,"value":0.080668,"unit":"ns/elem"}
+{"bench":"reduction","variant":"1 accumulator","x":16384,"value":0.88767,"unit":"ns/elem"}
+{"bench":"reduction","variant":"8 accumulators","x":16384,"value":0.1136,"unit":"ns/elem"}
+{"bench":"reduction","variant":"omp simd","x":16384,"value":0.21689,"unit":"ns/elem"}
+{"bench":"reduction","variant":"vector extension","x":16384,"value":0.057424,"unit":"ns/elem"}

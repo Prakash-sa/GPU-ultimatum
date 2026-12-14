@@ -1,0 +1,8 @@
+{"bench":"reserve","variant":"push_back, no reserve","x":1e+06,"value":0.54071,"unit":"ns/elem"}
+{"bench":"reserve","variant":"reserve first","x":1e+06,"value":0.40646,"unit":"ns/elem"}
+{"bench":"scratch","variant":"allocate per call","x":256,"value":270.26,"unit":"ns/call"}
+{"bench":"scratch","variant":"reuse buffer","x":256,"value":225.53,"unit":"ns/call"}
+{"bench":"arena","variant":"new per node","x":1e+06,"value":16.207,"unit":"ns/elem"}
+{"bench":"arena","variant":"monotonic arena","x":1e+06,"value":11.776,"unit":"ns/elem"}
+{"bench":"move","variant":"copy 1 KB string","x":1024,"value":764.82,"unit":"ns/elem"}
+{"bench":"move","variant":"move 1 KB string","x":1024,"value":20.97,"unit":"ns/elem"}

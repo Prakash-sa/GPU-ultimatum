@@ -1,0 +1,19 @@
+{"bench":"matmul","variant":"1 naive ijk","x":256,"value":2.0342,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"2 loop order ikj","x":256,"value":31.021,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"3 register block","x":256,"value":48.135,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"4 + k tiles","x":256,"value":48.37,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"5 + threads","x":256,"value":122.8,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"1 naive ijk","x":512,"value":1.8247,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"2 loop order ikj","x":512,"value":29.941,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"3 register block","x":512,"value":58.191,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"4 + k tiles","x":512,"value":57.259,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"5 + threads","x":512,"value":137.08,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"1 naive ijk","x":1024,"value":1.7009,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"2 loop order ikj","x":1024,"value":29.897,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"3 register block","x":1024,"value":44.006,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"4 + k tiles","x":1024,"value":48.349,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"5 + threads","x":1024,"value":141.86,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"2 loop order ikj","x":2048,"value":20.008,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"3 register block","x":2048,"value":15.783,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"4 + k tiles","x":2048,"value":42.924,"unit":"GFLOP/s"}
+{"bench":"matmul","variant":"5 + threads","x":2048,"value":103.41,"unit":"GFLOP/s"}

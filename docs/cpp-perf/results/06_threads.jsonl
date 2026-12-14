@@ -1,0 +1,24 @@
+{"bench":"false_sharing","variant":"packed","x":1,"value":2.0585,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 64 B","x":1,"value":1.9808,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 128 B","x":1,"value":1.99,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"packed","x":2,"value":9.7494,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 64 B","x":2,"value":2.2225,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 128 B","x":2,"value":2.2196,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"packed","x":3,"value":25.528,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 64 B","x":3,"value":2.7081,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 128 B","x":3,"value":2.5888,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"packed","x":4,"value":45.228,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 64 B","x":4,"value":2.4266,"unit":"ns/increment"}
+{"bench":"false_sharing","variant":"pad 128 B","x":4,"value":2.5657,"unit":"ns/increment"}
+{"bench":"scaling","variant":"memory-bound triad","x":1,"value":1,"unit":"speedup"}
+{"bench":"scaling","variant":"compute-bound","x":1,"value":1,"unit":"speedup"}
+{"bench":"bandwidth","variant":"triad","x":1,"value":61.318,"unit":"GB/s"}
+{"bench":"scaling","variant":"memory-bound triad","x":2,"value":1.0921,"unit":"speedup"}
+{"bench":"scaling","variant":"compute-bound","x":2,"value":1.9957,"unit":"speedup"}
+{"bench":"bandwidth","variant":"triad","x":2,"value":66.962,"unit":"GB/s"}
+{"bench":"scaling","variant":"memory-bound triad","x":3,"value":1.1072,"unit":"speedup"}
+{"bench":"scaling","variant":"compute-bound","x":3,"value":2.7891,"unit":"speedup"}
+{"bench":"bandwidth","variant":"triad","x":3,"value":67.892,"unit":"GB/s"}
+{"bench":"scaling","variant":"memory-bound triad","x":4,"value":0.92581,"unit":"speedup"}
+{"bench":"scaling","variant":"compute-bound","x":4,"value":2.9588,"unit":"speedup"}
+{"bench":"bandwidth","variant":"triad","x":4,"value":56.769,"unit":"GB/s"}

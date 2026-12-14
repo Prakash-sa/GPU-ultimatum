@@ -1,0 +1,21 @@
+{"bench":"latency","variant":"dependent load","x":4096,"value":1.2016,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":8192,"value":1.1907,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":16384,"value":1.236,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":32768,"value":1.3059,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":65536,"value":1.1872,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":131072,"value":1.2077,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":262144,"value":3.5759,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":524288,"value":4.5488,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":1048576,"value":5.2261,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":2097152,"value":6.2615,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":4194304,"value":6.9822,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":8388608,"value":7.9375,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":16777216,"value":82.844,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":33554432,"value":102.64,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":67108864,"value":142.21,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":134217728,"value":161.51,"unit":"ns/load"}
+{"bench":"latency","variant":"dependent load","x":268435456,"value":161.97,"unit":"ns/load"}
+{"bench":"traversal","variant":"row order","x":4096,"value":0.91998,"unit":"ns/elem"}
+{"bench":"traversal","variant":"column order","x":4096,"value":4.4888,"unit":"ns/elem"}
+{"bench":"layout","variant":"AoS","x":4194304,"value":1.1245,"unit":"ns/particle"}
+{"bench":"layout","variant":"SoA","x":4194304,"value":0.24116,"unit":"ns/particle"}

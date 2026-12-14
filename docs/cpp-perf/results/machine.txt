@@ -1,0 +1,4 @@
+uname: Linux aarch64
+cpus: 4
+compiler: g++ (Debian 14.2.0-19) 14.2.0
+flags: -std=c++20 -O3 -march=native -fopenmp -pthread

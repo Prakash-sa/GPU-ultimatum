@@ -1,0 +1,5 @@
+{"bench":"dispatch","variant":"virtual (heap objects)","x":1e+06,"value":4.6433,"unit":"ns/elem"}
+{"bench":"dispatch","variant":"std::variant","x":1e+06,"value":3.2893,"unit":"ns/elem"}
+{"bench":"dispatch","variant":"one array per type","x":1e+06,"value":0.89638,"unit":"ns/elem"}
+{"bench":"callback","variant":"std::function","x":1e+06,"value":0.88279,"unit":"ns/elem"}
+{"bench":"callback","variant":"template parameter","x":1e+06,"value":0.10029,"unit":"ns/elem"}

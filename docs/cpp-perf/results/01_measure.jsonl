@@ -1,0 +1,8 @@
+{"bench":"dead_code","variant":"result unused","x":0,"value":0,"unit":"ns/elem"}
+{"bench":"dead_code","variant":"result kept","x":0,"value":0.90598,"unit":"ns/elem"}
+{"bench":"first_touch","variant":"first pass","x":0,"value":2.5531,"unit":"ns/elem"}
+{"bench":"first_touch","variant":"second pass","x":0,"value":0.33522,"unit":"ns/elem"}
+{"bench":"first_touch","variant":"first pass","x":1,"value":1.388,"unit":"ns/elem"}
+{"bench":"first_touch","variant":"second pass","x":1,"value":0.24745,"unit":"ns/elem"}
+{"bench":"first_touch","variant":"first pass","x":2,"value":1.4716,"unit":"ns/elem"}
+{"bench":"first_touch","variant":"second pass","x":2,"value":0.094319,"unit":"ns/elem"}

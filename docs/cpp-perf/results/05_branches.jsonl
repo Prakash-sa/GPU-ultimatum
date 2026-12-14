@@ -1,0 +1,6 @@
+{"bench":"branches","variant":"branch","x":0,"value":3.0487,"unit":"ns/elem"}
+{"bench":"branches","variant":"branch","x":1,"value":0.45424,"unit":"ns/elem"}
+{"bench":"branches","variant":"branchless","x":0,"value":0.33542,"unit":"ns/elem"}
+{"bench":"branches","variant":"branchless","x":1,"value":0.32836,"unit":"ns/elem"}
+{"bench":"branches","variant":"vectorized","x":0,"value":0.29374,"unit":"ns/elem"}
+{"bench":"branches","variant":"vectorized","x":1,"value":0.29599,"unit":"ns/elem"}
