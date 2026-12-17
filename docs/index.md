@@ -1,12 +1,12 @@
 # GPU Ultimatum
 
-Notes on GPU programming and a hardware reference sheet for the NVIDIA GPUs I
-have run workloads on.
+Notes on GPU programming and hardware datasheets for data-center GPUs.
 
 ## Start here
 
-- **[GPU spec sheets](gpu-spec-sheets.md)**: T4, L40S, RTX PRO 6000 Blackwell,
-  A100 and H100 side by side. The interactive version is
+- **[GPU spec sheets](gpu-spec-sheets.md)**: a detailed datasheet for each of the
+  T4, L40S, RTX PRO 6000 Blackwell, A100, H100, H200, B200 and MI300X, plus a side-by-side
+  comparison. An interactive version covering five of them is
   [on Claude](https://claude.ai/artifact/TMvw41QWkQS1HHFvvfZArN).
 - **[GPU programming notes](notes/index.md)**: CUDA from the execution model up to
   multi-GPU and profiling.

@@ -78,7 +78,16 @@ exclude_docs: |
 
 nav:
   - Home: index.md
-  - GPU spec sheets: gpu-spec-sheets.md
+  - GPU spec sheets:
+      - Side by side: gpu-spec-sheets.md
+      - NVIDIA T4: gpus/t4.md
+      - NVIDIA L40S: gpus/l40s.md
+      - NVIDIA RTX PRO 6000: gpus/rtx-pro-6000.md
+      - NVIDIA A100: gpus/a100.md
+      - NVIDIA H100: gpus/h100.md
+      - NVIDIA H200: gpus/h200.md
+      - NVIDIA B200: gpus/b200.md
+      - AMD MI300X: gpus/mi300x.md
   - GPU programming notes:
       - Overview: notes/index.md
       - 1. Execution model: notes/01-execution-model.md

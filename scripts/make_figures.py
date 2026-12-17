@@ -612,6 +612,41 @@ def spec_bars():
     save(fig, "spec-bars.png")
 
 
+DATASHEETS = {  # name: (bandwidth TB/s, memory GB, FP64 TFLOPS, FP32 TFLOPS), from docs/gpus/*.md
+    "T4": (0.32, 16, 0.25, 8.1),
+    "L40S": (0.864, 48, 1.4, 91.6),
+    "RTX PRO 6000": (1.597, 96, 1.9, 120),
+    "A100 40 GB": (1.555, 40, 9.7, 19.5),
+    "H100 SXM": (3.35, 80, 34, 67),
+    "H200 SXM": (4.8, 141, 34, 67),
+    "B200": (7.7, 180, 37, 75),
+    "MI300X": (5.3, 192, 81.7, 163.4),
+}
+
+
+def datasheet_bars():
+    names = list(DATASHEETS)
+    colors = [RED if n == "MI300X" else TEAL for n in names]
+    fig, axes = plt.subplots(2, 2, figsize=(12, 6.6))
+    titles = ["Memory bandwidth (TB/s)", "Memory capacity (GB)", "FP64 (TFLOPS)", "FP32 (TFLOPS)"]
+    for i, (ax, title) in enumerate(zip(axes.flat, titles)):
+        vals = [DATASHEETS[n][i] for n in names]
+        ax.barh(names, vals, color=colors, height=0.68)
+        ax.invert_yaxis()
+        for y, v in enumerate(vals):
+            ax.text(v + max(vals) * 0.01, y, f"{v:g}", va="center", fontsize=10)
+        ax.set_title(title, fontsize=12, weight="bold", loc="left")
+        ax.set_xlim(0, max(vals) * 1.12)
+        ax.set_xticks([])
+        ax.tick_params(left=False)
+        for side in ("top", "right", "bottom"):
+            ax.spines[side].set_visible(False)
+    handles = [patches.Patch(color=TEAL, label="NVIDIA"), patches.Patch(color=RED, label="AMD")]
+    fig.legend(handles=handles, loc="lower center", ncol=2, frameon=False)
+    fig.tight_layout(rect=(0, 0.04, 1, 1))
+    save(fig, "gpu-datasheets.png")
+
+
 if __name__ == "__main__":
     thread_hierarchy()
     latency_hiding()
@@ -626,3 +661,4 @@ if __name__ == "__main__":
     triton_program_grid()
     triton_matmul()
     spec_bars()
+    datasheet_bars()

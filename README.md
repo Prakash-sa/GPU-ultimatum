@@ -9,7 +9,7 @@ GPU stacks) and a GPU hardware reference sheet.
 
 | Page | What it covers |
 |------|----------------|
-| [GPU spec sheets](docs/gpu-spec-sheets.md) | T4, L40S, RTX PRO 6000 Blackwell, A100, H100 side by side ([interactive version](https://claude.ai/artifact/TMvw41QWkQS1HHFvvfZArN)) |
+| [GPU spec sheets](docs/gpu-spec-sheets.md) | Datasheet per GPU in `docs/gpus/` (T4, L40S, RTX PRO 6000 Blackwell, A100, H100, H200, B200, MI300X): unit counts, clocks, memory levels, throughput per format, CUDA limits, links, power, MIG, variants, sources; plus a side-by-side page ([interactive version](https://claude.ai/artifact/TMvw41QWkQS1HHFvvfZArN)) |
 | [1. Execution model](docs/notes/01-execution-model.md) | Threads, warps, blocks, grids, SMs, divergence |
 | [2. Memory hierarchy](docs/notes/02-memory-hierarchy.md) | Registers, shared, L1/L2, global, constant, unified memory |
 | [3. Performance optimization](docs/notes/03-performance.md) | Roofline, coalescing, occupancy, bank conflicts, tiling |
